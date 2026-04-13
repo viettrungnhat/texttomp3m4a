@@ -1,0 +1,11 @@
+TextToMp3Portable/AppData/
+TextToMp3Portable/build/
+TextToMp3Portable/__pycache__/
+TextToMp3Portable/*.pyc
+TextToMp3Portable/*.pyo
+TextToMp3Portable/*.log
+TextToMp3Portable/.pytest_cache/
+TextToMp3Portable/.mypy_cache/
+TextToMp3Portable/.venv/
+TextToMp3Portable/venv/
+.vscode/
