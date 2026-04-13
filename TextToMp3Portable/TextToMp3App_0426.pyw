@@ -150,7 +150,7 @@ def _prompt_vault_password():
         temp_root.withdraw()
         password = simpledialog.askstring(
             "Nhap mat khau secrets",
-            "Nhap mat khau de mo vault bi mat:\nGoi y: Sinh nhật Bảo Khiêm-Linh Dương",
+            "Nhap mat khau de mo vault bi mat:\nGoi y: Sinh nhật Bảo Khiêm-Linh Dương Call 0916385682",
             show="*",
             parent=temp_root,
         )
